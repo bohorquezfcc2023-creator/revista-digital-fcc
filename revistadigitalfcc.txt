@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Revista Digital </title>
+    <style>
+        body {
+            font-family: Roboto;
+            margin: 0;
+            background-color: #e8f5e9;
+            font-size: 16px;
+           line-height: 1.6; 
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 50px;
+            text-align: center;
+        }
+        nav {
+            background-color:#c8e6c9; 
+            padding: 10px;
+            text-align: center;
+        }
+         nav a {
+            color: black;
+            margin: 45px;
+            text-decoration: lora ;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            background-color:white;
+            margin: 40px;
+            border-radius: 8px;
+
+             h2 {
+    color: #000000;
+        }
+
+        footer {
+            background-color: #2e7d32 ;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+<header class="encabezado">
+
+    <div class="logo">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.01y0cuSGbAVkv1I1E928-gAAAA?rs=1&pid=ImgDetMain&o=7&rm=3.png" alt="Logo Colegio">
+    </div>
+
+    <h1> Revista Digital Escolar </h1>
+
+    <h3>Colegio Dr. Francisco Campos Coello</h3>
+    <p><em>"Educando con valores para el futuro"</em></p>
+<p><em>EL HONOR , LAS CIENCIAS , LAS ARTES , SERAN LA TEA QUE ILUMINA NUESTRAS MENTES <p><em> 
+    <nav>
+        <a href="#historia">Historia</a>
+        <a href="#himno">Himno</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#docentes">Docentes</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+
+<section id="historia" class="revista seccion-centrada">
+    <h2>📖 Historia del Colegio</h2>
+
+    <p>
+        El Colegio Dr. Francisco Campos Coello fue fundado con el objetivo
+        de brindar una educación integral basada en valores, disciplina
+        y excelencia académica.
+    </p>
+
+    <img src="https://th.bing.com/th/id/OIP.VpEj61sxzOZ-SE18K9KiyAHaHa?w=200">
+
+    <p> El doctor Francisco Campos, rector del colegio San Vicente en 1877, se propuso implantar en dicho colegios estos estudios con el objeto de obviar las dificultades que se presentaban a los jóvenes guayaquileños que querían cursar esta carrera, los que no podían hacerlo en su ciudad natal, teniendo obligadamente que ausentarse de esta provincia, como más cerca a Quito donde llegaban después de seis días de penoso cabalgar, siendo para muchos de aquellos jóvenes un motivo de desaliento que truncaba su porvenir.</p>
+
+ <h4>La Unidad Educativa Fiscal Dr. Francisco Campos Coello, ubicada en la Cdla. Atarazana de Guayaquil, es una institución con más de 66 años de trayectoria educativa. Lleva el nombre del ilustre escritor, historiador y gestor guayaquileño (1841-1916). Se caracteriza por su formación en bachillerato técnico y bachillerato en ciencias. 
+Fundación y Legado: El colegio rinde homenaje al Dr. Francisco Campos Coello, quien fuera Presidente del Concejo Cantonal de Guayaquil y una figura destacada en la historia de la ciudad.
+Trayectoria: Con más de 6 décadas de servicio, la institución ha pasado por procesos de renovación, incluyendo mejoras en infraestructura.
+Hitos Importantes: En el año 2001, la institución vivió un hito importante conocido como "La toma del Colegio", liderado por estudiantes para lograr cambios administrativos y mejoras en las instalaciones.
+Actualidad: Ofrece educación en jornadas matutina y vespertina, contando con especialidades como Informática, Contabilidad y Ciencias. Cuenta con laboratorios modernos, áreas deportivas y una banda de paz activa.
+Identidad: Se promueve la excelencia educativa, la disciplina y la formación integral de los estudiantes. 
+El plantel es reconocido en el ámbito fiscal de Guayaquil, enfocado en la formación de líderes y profesionales técnicos. 
+    </h4>
+</section>
+
+
+</section>
+<<main>
+
+<section id="himno" class="revista seccion-centrada">
+    <h2>🎵 Himno al Colegio</h2>
+
+    <p>
+        Adelante Francisco Campos Coello,<br>
+        adalid del estudio y libertad;<br>
+        es tu nombre un emblema de progreso,<br>
+        juventud de la patria inmortal.
+    </p>
+
+    <p>
+        Sempiternas tus aulas enseñan<br>
+        el valor, la justicia y la fe;<br>
+        son eternas las mentes que sueñan<br>
+        libertad, patriotismo y altivez.
+    </p>
+
+    <p>
+        Con tus libros heroicos soldados,<br>
+        combatiendo el desprecio y desdén;<br>
+        como alumnos del templo sagrado,<br>
+        a la patria inmortal cantaré.
+    </p>
+
+    <p>
+        En las ciencias seremos primeros,<br>
+        disciplina y personas de bien;<br>
+        lucharemos con alma y empeño,<br>
+        Camposino por siempre seré.
+    </p>
+</section>
+
+</main>
+
+<section id="actividades">
+    <h2>🎨 Actividades Destacadas</h2>
+    <p>
+        Durante el año se realizan actividades culturales, deportivas y académicas
+        que fortalecen el aprendizaje y la convivencia estudiantil.
+    </p>
+<img src="https://scontent.fgye1-2.fna.fbcdn.net/v/t39.30808-6/535401303_752268374339774_1417500945065654839_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LAg-Chy_r7MQ7kNvwHCyM5w&_nc_oc=Adl9jNnUyZNiNVIpbaWktvnz1WMTRroio5jcef0Osk3aBiXAn-TPIkAhx4yiDuCzsM4&_nc_zt=23&_nc_ht=scontent.fgye1-2.fna&_nc_gid=GWl7sFPNoRthnL2FkHiesQ&oh=00_AfuAZ0iH2m87aNbPf4ZPKGuvzsUgH2zj0Jx0T7JEtRRY2g&oe=6984319E">
+
+<img src="https://scontent.fgye1-1.fna.fbcdn.net/v/t39.30808-6/559671145_787748937458384_4433620178307146302_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2jF3kbsicNEQ7kNvwHzIe66&_nc_oc=AdmifZGWXgE-56aDyaEwANXen15PQBNhKaMmh2fOkAg7n76r8mpTwJhE5X5TVcyk9hM&_nc_zt=23&_nc_ht=scontent.fgye1-1.fna&_nc_gid=l3njMPCBZpptYQ0i7OAAlw&oh=00_AfuVgBksyhPE3L0tvUbKDJHCZR7bX7JKFDoNZwhHFbEqrQ&oe=698412C6">
+
+<img src="https://scontent.fgye1-1.fna.fbcdn.net/v/t39.30808-6/571264691_805120729054538_8536235712881746361_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=62yK5NaevgoQ7kNvwEavTsM&_nc_oc=AdmuxH-p9o1UB76WOAhTM8moXFkyVBqjzO_uW63MB1iOfTdPJqHehVe8j_xPnvd2R0g&_nc_zt=23&_nc_ht=scontent.fgye1-1.fna&_nc_gid=JsNVHrZOX7Ii27QM6VnbMg&oh=00_AfsSQxUJtD9wPrAKVIadvkHkr09ZZ3eqCqKfljyBOGBEOA&oe=69840BA6">
+
+<img src="https://scontent.fgye1-2.fna.fbcdn.net/v/t39.30808-6/482023116_620564704176809_1845186651022002385_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fsnQFZ_RNIIQ7kNvwE6V1ly&_nc_oc=Adk2n2IOqNmVgxR3GzInWQ7ZUn4pSzXkuWzbDu_yn9yhbeECHKmmM1AyK2yFeMbvbNk&_nc_zt=23&_nc_ht=scontent.fgye1-2.fna&_nc_gid=7Lci8cIR_GSpznylN7VABg&oh=00_AfvG65Ylxy2H2VOG-r6GCcCJ6hiX7vm5boI8SwTKgShYIA&oe=69840CEB">
+
+
+<img src="https://scontent.fgye1-2.fna.fbcdn.net/v/t39.30808-6/482005761_620561664177113_5769455991729512323_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=FLfy6DfJJtMQ7kNvwGNA_Ro&_nc_oc=AdlDsuB4VmUdAjc6ytQXQ5k2wW3p_p4juZb_aOeuWIo_l2Z8Kl57Qxb7BPWEg_E2dng&_nc_zt=23&_nc_ht=scontent.fgye1-2.fna&_nc_gid=c7-YaLP18zJ0AHPWGQc2rg&oh=00_AfsJz55KUMzHzlRPG2jNZ7yL18lTwp_zP9HQKRidO7HOsA&oe=69841C53">
+
+</section>
+
+<section id="docentes">
+    <h2>👩‍🏫 Nuestro Equipo Docente</h2>
+    <p>
+        Contamos con profesores altamente capacitados, comprometidos con la formación
+        integral de nuestros alumnos. </p>
+
+<section id="jornadas">
+    <h2>📊 Jornadas </h2>
+
+    <div class="comparativo">
+        <div class="columna">
+            <h3>🌞 Jornada Matutina</h3>
+            <ul>
+                <li>Horario: 07h00 – 12h00</li>
+                <li>Clases académicas principales</li>
+                <li>Mayor rendimiento cognitivo</li>
+                <li>Actividades deportivas matinales</li>
+            </ul>
+        </div>
+
+        <div class="columna">
+            <h3>🌙 Jornada Vespertina</h3>
+            <ul>
+                <li>Horario: 13h00 – 18h00  </li>
+                <li>Ideal para estudiantes trabajadores </li>
+                <li>Refuerzo académico </li>
+                <li>Actividades culturales </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+
+<img src="https://tse2.mm.bing.net/th/id/OIP.YmRpvV2d1K4QX6Ve3eJGHQHaDn?rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Nuestro Equipo Docentes">
+
+
+
+</section>
+
+<section id="contacto">
+    <h2>📞 Contacto</h2><section id="croquis">
+    <h2>📍 Croquis de Ubicación</h2>
+
+    <div class="croquis">
+        <div class="croquis-texto">
+            <p>
+                El <strong>Colegio Dr. Francisco Campos Coello</strong> se encuentra ubicado
+                en la ciudad de <strong>Guayaquil</strong>, en una zona de fácil acceso.
+           CDLA ATARAZANA (7 PA 11A NE) MZ F2F3 PASEO SIETE Y PASEO OCHO CUARTO PASAJE Y SEXTO PASAJE
+GUAYAS , GUAYAQUIL, 090112 <br> </p>
+
+            <p>
+                <strong> Donde podemos encontrar:</strong><br>
+                • Acceso a transporte público<br>
+                • Zona educativa
+            </p>
+
+            <p>
+                Este croquis facilita la ubicación del plantel para estudiantes,
+                padres de familia y visitantes.
+            </p>
+        </div>
+
+        <!-- Mapa -->
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.945261972379!2d-79.88760446002951!3d-2.1744997372522943!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d6dcf15555555%3A0x744916374e34bb89!2sUnidad%20Educativa%20Fiscal%20%22Dr.%20Francisco%20Campos%20Coello%22!5e0!3m2!1sen!2sus!4v1769358906972!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen=" " loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe>       
+    </div>
+</section>
+
+   <h3>Redes Sociales</h3>
+
+  <h3 style="color: #333;">Redes Sociales Oficiales - Campos Coello</h3>
+
+    <a href="https://www.facebook.com/uef.camposcoello?locale=es_LA" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="display: inline-block; background-color: #1877F2; color: white; padding: 12px 25px; margin: 5px; text-decoration: none; border-radius: 8px; font-weight: bold;">
+     Ir a Facebook
+  </a>
+  <a href="https://www.bing.com/ck/a?!&&p=7815c8de386ac9c64fdcd7c231b8edee813d4d27ddeeade34669291c096e4a32JmltdHM9MTc2OTgxNzYwMA&ptn=3&ver=2&hsh=4&fclid=07a209de-e192-6fdc-240d-1ac8e06f6e94&psq=ig+dr+francisco+campos+coello&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS91ZWYuY2FtcG9zLmNvZWxsby8" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="display: inline-block; background-color: #E4405F; color: white; padding: 12px 25px; margin: 5px; text-decoration: none; border-radius: 8px; font-weight: bold;">
+     Ir a Instagram
+  </a>
+
+  <a href="https://www.youtube.com/@uefdr.franciscocamposcoell1840" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="display: inline-block; background-color: #FF0000; color: white; padding: 12px 25px; margin: 5px; text-decoration: none; border-radius: 8px; font-weight: bold;">
+     Ir a YouTube
+  </a>
+
+</div>
+<p style="font-family: Arial; color: #333;">
+  <strong>Teléfono:</strong> 
+  <a href="tel:+59342392528" style="color: #007bff; text-decoration: none;">(+593) 99 968 7411) </a>
+</p>
+
+   
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 DR. FRANCISCO CAMPOS COELLO - Revista Digital </p>
+</footer>
+
+</body>
+</html>
